@@ -133,11 +133,12 @@
         <section id="contact">
             <h2>Contact Me</h2>
 
-            <form method="post" action="https://api.web3forms.com/submit"></form>
+            <form action="https://api.web3forms.com/submit" method="post" >
+                
                 <input type="hidden" name="access_key" value="bd3e4399-cac3-4e8d-a16c-454977d4e858">
                 <input type="hidden" name="subject" value="New message from my About Me page">
                 <input type="hidden" name="redirect" value="rvcc-grid.github.io/fa26-about-me-Joscar74/thanks.html">
-                
+
                 <fieldset>
                     <legend>Contact Form</legend>
 
@@ -150,11 +151,11 @@
                         <label for="email">Email:</label>
                         <input type="email" id="email" name="email" required>
                     </p>
-                    
+
                     <p>
                         <label for="phone">Phone (optional):</label>
                         <input type="tel" id="phone" name="phone">
-                    
+
                         <label for="phone type">Phone type (optional):</label>
                         <select id="phone type" name="phone type">
                             <option value="Contact Method">Contact Method</option>
@@ -166,15 +167,15 @@
 
                     <p>
                         <label for="message">Message:</label><br>
-                        <textarea id="message" name="message" ></textarea>
+                        <textarea id="message" name="message"></textarea>
                     </p>
 
-                <p>Would you like a follow-up?</p>
+                    <p>Would you like a follow-up?</p>
                     <ul>
                         <li>
                             <input type="radio" id="followup-yes" name="followup" value="yes">
                             <label for="followup-yes">Yes</label>
-                        
+
                             <input type="radio" id="followup-no" name="followup" value="no">
                             <label for="followup-no">No</label>
                         </li>
@@ -190,7 +191,7 @@
     <footer>
         &copy; Joscar Toribio 2026.
     </footer>
-<script src="https://web3forms.com/client/script.js" async defer></script>
+    <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 
 </html>
