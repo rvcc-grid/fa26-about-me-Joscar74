@@ -115,21 +115,11 @@
 
             <div>
 
-                <p>The castle is on the very edge of a terrible precipice. A stone falling from the window would fall a
-                    thousand feet without touching anything! As far as the eye can reach is a sea of green tree tops,
-                    with occasionally a deep rift where there is a chasm. Here and there are silver threads where the
-                    rivers wind in deep gorges through the forests.</p>
+                <p>After doing the Embed a CodePen assignment, I got genuinely curious about what CSS animations can do with nothing more than HTML and CSS. Seeing cards glide into place, status dots pulse smoothly, and clever visual effects run live inside a pen made me want to pick CSS animations for this topic and figure out how it actually works.</p>
 
-                <p>How these papers have been placed in sequence will be made manifest in the reading of them. All
-                    needless matters have been eliminated, so that a history almost at variance with the possibilities
-                    of later-day belief may stand forth as simple fact. There is throughout no statement of past things
-                    wherein memory may err, for all the records chosen are exactly contemporary, given from the
-                    standpoints and within the range of knowledge of those who made them.</p>
+                <p>Digging into the mechanics showed me that CSS animations give developers a clean, declarative way to guide user attention, show state changes, and make interfaces feel responsive without leaning on extra JavaScript for routine motion. In practice, they work by pairing a keyframes rule, which defines visual states at percentages like 0%, 50%, and 100% (or and to), with animation properties like animation-duration, animation-timing-function, animation-iteration-count, and animation-fill-mode.</p>
 
-                <p>The morning of 16 May broke bright and cheerful. The sun shone warm and brilliant, and the birds sang
-                    sweetly in the trees. The very air seemed full of hope and happiness. I felt that the cloud of gloom
-                    which had been hanging over us for so long was lifting, and that we were about to enter upon a new
-                    phase of our strange and terrible experience.</p>
+                <p>One of the biggest takeaways from my research is performance. Animating transform and opacity is much smoother than animating layout properties like width or top because the browser can handle those changes much more efficiently without recalculating layout on every frame. Good motion design also stays subtle and accessible. A light entrance slide or calm status pulse helps draw attention without getting in the way of reading, and using a prefers-reduced-motion media query respects users who prefer less movement on screen.</p>
             </div>
         </article>
 
