@@ -23,11 +23,21 @@
     <!--  The body element contains all stuff shown to a visitor-->
 
     <header>
-        <!--The header shows the logo and the page title -->
-        <div>
-            <img src="img/bob.svg" alt="A blue origami bird" />
-            <h1>About Me</h1>
-        </div>
+    <!--The header shows the logo and the page title -->
+     <nav class="navbar">
+            <div class="logo">
+                <img src="img/bob.svg" class="logo-img" alt="A blue origami bird"/>
+                <h1 class="logo-title">About Me</h1>
+            </div>
+           <div class="navbar-links">
+                <ul>
+                    <li><a class="nav-links" href="#bio">Bio</a></li>
+                    <li><a class="nav-links" href="#gallery">Gallery</a></li>
+                    <li><a class="nav-links" href="#lit" >Article</a></li>
+                    <li><a class="nav-links" href="#contact" >Contact Me</a></li>
+                </ul>
+            </div> 
+        </nav>
     </header>
 
 
@@ -155,7 +165,9 @@
                     <p>
                         <label for="phone">Phone (optional):</label>
                         <input type="tel" id="phone" name="phone">
+                    </p>
 
+                    <p>
                         <label for="phone type">Phone type (optional):</label>
                         <select id="phone type" name="phone type">
                             <option value="Contact Method"></option>
