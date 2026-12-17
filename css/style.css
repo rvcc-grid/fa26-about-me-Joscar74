@@ -1,4 +1,4 @@
-/* A75E3F,  FCFB0A, 7C0AFC, 0AFCDC, FC510A|, #4B5765, #665D4E, #949DA6, #BAAA8C, #2780E5  */
+/* Colors for copy and paste: #4B5765, #665D4E, #949DA6, #BAAA8C, #2780E5  */
 
 body {
     background-color: #4B5765;
@@ -45,9 +45,9 @@ header img {
     text-align: center;
     background-color: #F2E9E4;
     color: #665D4E;
-    padding: 1px;
+    padding: 10px;
     border: 4px solid #665D4E;
-    border-radius: 150px;
+    border-radius: 15rem;
     box-shadow: 10px 10px 10px rgba(0, 0, 0, .5);
     margin: 2rem auto 0 auto;
     border-bottom: 6px solid #665D4E;
@@ -108,6 +108,10 @@ header img {
     margin: 5rem auto;
 }
 
+#hobbies li:nth-child(2),
+#hobbies li:nth-child(3) {
+    border-top: 5px double #665D4E;
+}
 
 /*Gallery*/
 #gallery {
@@ -126,7 +130,13 @@ header img {
     width: 100%;
     max-width: 100%;
     border-radius: 1rem;
-    display: block
+    display: block;
+    transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+}
+
+#gallery img:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
 }
 
 #gallery hr {
@@ -387,7 +397,7 @@ footer {
     }
 
     #hobbies p {
-        font-size: 400px;
+        font-size: 40px;
     }
 
     #hobbies li {
@@ -598,7 +608,7 @@ footer {
     }
 
     #gallery h2 {
-        padding-top: none;
+        padding-top: 0;
     }
 
     #lit div {
@@ -606,7 +616,7 @@ footer {
         grid-template-columns: 1fr 1fr 1fr;
         gap: 32px;
         margin: 1rem auto 0.2rem auto;
-        padding: none;
+        padding: 0;
         width: 100%;
         height: auto;
         text-align: justify;
@@ -629,7 +639,7 @@ footer {
         max-width: 850px;
         height: auto;
         margin: 5rem auto 3rem auto;
-        padding: 2rem, 1.5rem;
+        padding: 2rem 1.5rem;
     }
 
     #video h2 {
@@ -642,7 +652,7 @@ footer {
         width: 70%;
         height: auto;
         aspect-ratio: 16 / 9;
-        padding: 2rem, auto;
+        padding: 2rem auto;
         margin: 0 auto;
     }
 
